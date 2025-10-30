@@ -1,0 +1,22 @@
+/* src/styles/grain.css */
+:root {
+  --bg: #f8f5f2;
+  --text: #5a4634;
+  --accent: #d4a373;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(rgba(90,70,52,0.03) 1px, transparent 1px);
+  background-size: 3px 3px;
+  opacity: .6;
+}
