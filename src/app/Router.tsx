@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import { Navbar } from '../components/Navbar';
 import { Home } from './pages/Home';
-import { Schedule } from './pages/Schedule';
+import  Schedule  from './pages/Schedule';
 import { Address } from './pages/Address';
 import { Checkout } from './pages/Checkout';
 import { Success } from './pages/Success';
